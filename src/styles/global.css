@@ -67,6 +67,7 @@ body::-webkit-scrollbar-thumb {
   z-index: 50;
   font-family: monospace;
   color: transparent;
+  user-select: none;
   text-transform: uppercase;
   -webkit-text-stroke: 0.1vmax #fff;
 }
