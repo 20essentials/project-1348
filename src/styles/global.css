@@ -55,3 +55,18 @@ body::-webkit-scrollbar-thumb {
     scrollbar-color: var(--sb-thumb-color) var(--sb-track-color);
   }
 }
+
+.am-main-title {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 2vmax;
+  width: fit-content;
+  font-style: italic;
+  z-index: 50;
+  font-family: monospace;
+  color: transparent;
+  text-transform: uppercase;
+  -webkit-text-stroke: 0.1vmax #fff;
+}
