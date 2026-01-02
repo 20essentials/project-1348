@@ -1,5 +1,6 @@
 import { type Metadata } from 'next';
 import '@/styles/global.css';
+import { Analytics } from '@vercel/analytics/next';
 import { inter } from '@/lib/fonts';
 
 export const metadata: Metadata = {
@@ -17,7 +18,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang='en' className={inter.className}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
